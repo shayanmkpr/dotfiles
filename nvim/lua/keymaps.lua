@@ -7,7 +7,7 @@ keymap("n", "<leader>q", ":q<CR>")
 keymap("n", "<leader>f", "<cmd>Telescope find_files<CR>")
 keymap("n", "<leader>lg", "<cmd>Telescope live_grep<CR>")
 
-keymap("n", "<leader>vv", "<C-w>w")
+keymap("n", "<leader>a", "<C-w>w")
 keymap("n", "<leader>e", ":NvimTreeToggle<CR>")
 keymap("n", "<leader>o", "<cmd>Outline<CR>")
 -- keymap("n", "<leader>o", "<cmd>Telescope lsp_document_symbols<cr>")
