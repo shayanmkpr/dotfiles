@@ -1,4 +1,4 @@
-{ "workbench.colorTheme": "Noctokai",
+{
     "editor.fontSize": 14.5,
     "editor.lineNumbers": "relative",
     "window.density.editorTabHeight": "compact",
@@ -64,4 +64,5 @@
     "workbench.browser.showInTitleBar": false,
     "claudeCode.preferredLocation": "panel",
     "security.workspace.trust.untrustedFiles": "open",
+    "go.toolsManagement.autoUpdate": true,
 }

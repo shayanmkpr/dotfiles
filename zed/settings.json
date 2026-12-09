@@ -1,0 +1,37 @@
+{
+  "buffer_font_size": 14.0,
+  "ui_font_size": 14.5,
+  "terminal": {
+    "dock": "right",
+    "font_size": 15.0,
+  },
+  "git_panel": {
+    "group_by": "staging",
+    "dock": "left",
+  },
+  "base_keymap": "VSCode",
+  "debugger": { "dock": "left" },
+  "project_panel": { "dock": "left" },
+  "ui_font_family": ".ZedSans",
+  "icon_theme": {
+    "mode": "light",
+    "light": "Material Icon Theme",
+    "dark": "Material Icon Theme",
+  },
+  "agent": { "button": false, "favorite_models": [], "model_parameters": [] },
+  "vim_mode": true,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Ayu Dark",
+  },
+  "experimental.theme_overrides": {
+    "syntax": {
+      "comment": { "font_style": "italic" },
+      "string": { "font_style": "italic" },
+      "keyword": { "font_style": "italic" },
+      "function": { "font_style": "italic" },
+      "type": { "font_style": "italic" },
+    },
+  },
+}

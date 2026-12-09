@@ -64,7 +64,7 @@ return {
 
                 map("n", "<leader>hu", gs.prev_hunk, "Preview hunk")
                 map("n", "<leader>hl", gs.next_hunk, "Preview hunk")
-                map("n", "<leader>hd", gs.diffthis, "Diff this")
+                map("n", "<leader>hd", gs.diff, "Diff this")
 
                 map("n", "<leader>hb", function()
                     gs.blame_line({ full = true })
